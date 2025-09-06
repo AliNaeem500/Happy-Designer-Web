@@ -15,7 +15,7 @@ import Realistic_Styel_Character from '../Public/Realistic_Styel_Character.jpeg'
 import Sculpting_Wolf from '../Public/Sculpting_Wolf.png'
 import Skeleton_Ghost from '../Public/Skeleton_Ghost.jpeg'
 import VR_Chat from '../Public/VR_Chat.jpeg'
-import { div } from "framer-motion/client";
+
 
 export default function SeeMore() {
   return (
